@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+db.sqlite3
+
+# Virtual environments
+venv/
+env/
+pdfkit_env311/
+.venv/
+
+# Python packages (important)
+site-packages/
+
+# Django
+*.log
+staticfiles/
+media/
+
+# Flutter
+build/
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
