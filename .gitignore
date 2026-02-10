@@ -8,6 +8,8 @@ db.sqlite3
 
 # Virtual environments
 venv/
+*.env
+.env.*
 env/
 .env
 pdfkit_env311/
